@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pinsoundpliers.github.io/scum-save-editor/sitemap.xml
